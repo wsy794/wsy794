@@ -7,4 +7,4 @@ B.S. Student, School of Artificial Intelligence, Xi'an Jiaotong University
 - ORCID: https://orcid.org/0009-0008-9760-2927
 - GitHub: https://github.com/wsy794
 
-Expected graduation: 【2028】
+Expected graduation: 【2030】
